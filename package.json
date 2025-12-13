@@ -59,7 +59,14 @@
     "typescript": "^5.3.3"
   },
   "dependencies": {
+    "@nestjs/common": "^10.0.0",
+    "@nestjs/typeorm": "^11.0.0",
     "@t3-oss/env-core": "^0.7.1",
+    "@types/pg": "^8.16.0",
+    "dayjs": "^1.11.10",
+    "drizzle-orm": "^0.32.0",
+    "pg": "^8.11.5",
+    "typeorm": "^0.3.28",
     "zod": "^3.22.4"
   }
 }

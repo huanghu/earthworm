@@ -172,6 +172,21 @@
         </tbody>
       </table>
     </section>
+
+    <!-- 学习数据面板入口 -->
+    <section>
+      <h2 class="text-xl font-medium">学习数据</h2>
+      <div class="card bg-base-100 p-4 shadow-md">
+        <div class="card-body">
+          <p class="mb-4">查看您的学习进度和连续学习天数</p>
+          <NuxtLink
+            to="/user/learning-data"
+            class="btn btn-primary"
+            >进入学习数据面板</NuxtLink
+          >
+        </div>
+      </div>
+    </section>
   </div>
   <CustomShortcutDialog />
 </template>
