@@ -3,6 +3,11 @@
     class="mx-auto my-8 w-full max-w-screen-lg space-y-8 rounded-lg bg-base-100 px-6 py-8 shadow-even-lg dark:bg-gray-900 dark:shadow-gray-700 md:px-12"
   >
     <section>
+      <h2 class="text-xl font-medium">学习数据面板</h2>
+      <LearningDataPanel />
+    </section>
+
+    <section>
       <h2 class="text-xl font-medium">游戏模式</h2>
       <table class="table text-base">
         <tbody>
@@ -177,6 +182,7 @@
 </template>
 
 <script setup lang="ts">
+import LearningDataPanel from "~/components/LearningDataPanel.vue";
 import { useAutoNextQuestion } from "~/composables/user/autoNext";
 import { useErrorTip } from "~/composables/user/errorTip";
 import { GamePlayMode, useGamePlayMode } from "~/composables/user/gamePlayMode";
